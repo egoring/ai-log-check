@@ -1,0 +1,12 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "allowed_hosts": ["127.0.0.1"],
+  "log_path": "demo/log.jsonl",
+  "log_timeout": 3,
+  "selectors": {
+    "question": "#question",
+    "file": "#file",
+    "submit": "#send",
+    "done": "#answer"
+  }
+}
